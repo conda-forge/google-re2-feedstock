@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: google-re2
-  version: "1.1.20251105"
+  version: "1.1.20261208"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 1db14a292ee8303b91e91e7c37e05ac17d3c467f29416c79ac70a78be3e65bda
+  sha256: 5698d1fd7936d13267d16234db874856c8b8ee85764b9537cfc7d4c09ef82951
 
 build:
-  number: 3
+  number: 0
   script:
     env:
       CL: "/std:c++17"
@@ -32,8 +32,8 @@ requirements:
     - ${{ compiler('cxx') }}
   host:
     - python
-    - pybind11
     - pip
+    - pybind11
     - re2
     - setuptools
   run:
