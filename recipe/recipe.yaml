@@ -32,8 +32,8 @@ requirements:
     - ${{ compiler('cxx') }}
   host:
     - python
-    - pybind11
     - pip
+    - pybind11
     - re2
     - setuptools
   run:
